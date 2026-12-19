@@ -5,7 +5,6 @@ DESCRIPTION: Script file for my webpage
 
 'use strict';
 
-
 document.addEventListener('DOMContentLoaded', () =>{
 
     collect_user_data();
@@ -15,11 +14,6 @@ document.addEventListener('DOMContentLoaded', () =>{
     primordial_ooze();
     
 });
-
-
-///////////////////////////////////////////////////////////////////////////////
-
-
 
 const primordial_ooze = function(){
     const oozes = document.querySelectorAll('.ooze');
@@ -106,7 +100,6 @@ const toggle_container_height = function(event){
     const collapsedHeightDesktop = '6.5vh';
     const clickedButton = event.target;
     const parentContainer = clickedButton.closest(".blackBar");
-    console.log(parentContainer);
     if(parentContainer.style.maxHeight == collapsedHeightMobile || parentContainer.style.maxHeight == collapsedHeightDesktop){
         let numChildren = (parentContainer.children).length;
         if(numChildren > 2){

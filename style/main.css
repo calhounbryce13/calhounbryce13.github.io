@@ -125,8 +125,8 @@ form > *{
     font-family: inherit;
     background-color: var(--accent-color);
     border-radius: 10px;
-    height: 3vw;
-    width: 3vw;
+    height: 11vw;
+    width: 11vw;
     font-size: 6vw;
     font-weight: 500;
     background-image: url("../media/icons/crossed_arrows_black.png");
@@ -135,7 +135,8 @@ form > *{
 
 @media(min-width: 900px){
     #close-modal-button{
-        font-size: 2vw;
+        height: 3vw;
+        width: 3vw;
     }
 }
 
