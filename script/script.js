@@ -22,7 +22,6 @@ const primordial_ooze = function(){
         const delay = -Math.random() * duration;
         const x = Math.random() * 95;
         const size = 30 + Math.random() * 80;
-
         ooze.style.setProperty('--duration', `${duration}s`);
         ooze.style.setProperty('--delay', `${delay}s`);
         ooze.style.setProperty('--x', `${x}%`);
