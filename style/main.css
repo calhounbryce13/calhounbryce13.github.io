@@ -549,7 +549,7 @@ a{
     flex-shrink: 1;
     flex-grow: 1;
     opacity: 0;
-    overflow-y: auto;
+    overflow-y: hidden;
     animation: container_introduction 1s ease-in-out forwards;
 }
 
@@ -603,7 +603,6 @@ a{
 }
 
 .content.noImage{
-    
     align-items: center;
     word-wrap: break-word;
     white-space: normal;

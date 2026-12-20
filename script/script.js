@@ -100,6 +100,7 @@ const toggle_container_height = function(event){
     const clickedButton = event.target;
     const parentContainer = clickedButton.closest(".blackBar");
     if(parentContainer.style.maxHeight == collapsedHeightMobile || parentContainer.style.maxHeight == collapsedHeightDesktop){
+        parentContainer.style.overflowY = "auto";
         let numChildren = (parentContainer.children).length;
         if(numChildren > 2){
             numChildren = numChildren - 1;
@@ -108,6 +109,7 @@ const toggle_container_height = function(event){
         parentContainer.style.maxHeight = newHeight + 'vh';
         clickedButton.classList.add('dynamic-container-button-expanded');
     }else{
+        parentContainer.style.overflowY = "hidden";
         if(window.matchMedia("(max-width: 900px)").matches){
             parentContainer.style.maxHeight = collapsedHeightMobile;
         }
