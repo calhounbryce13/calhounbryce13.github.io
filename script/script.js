@@ -187,14 +187,13 @@ async function process_user_data(event){
                         toggle_modal();
                         break;
                     case 400:
-                        window.alert("issue with that request");
+                        window.alert("There was an issue with the payload on that request");
                         break;
                     case 500:
-                        window.alert("There was an issue with the server on that request");
+                        window.alert("There was an issue communicating with the database on that request. Please try again.");
                         break;
                     default:
                         window.alert("there was an unexpected issue with that request");
-                        console.log("error: unexpected issue with request");
                         break;
                 }
             }catch(error){
@@ -207,7 +206,7 @@ async function process_user_data(event){
             }
             return;
         }
-        window.alert("Please fill out the entire form!");
+        window.alert("The message field is empty!");
         return;
     }
     console.log("error: unexpected error extracting form data");
