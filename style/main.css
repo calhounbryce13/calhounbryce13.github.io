@@ -321,20 +321,20 @@ form > *{
 }
 
 .git-repo{
-    background-image: url('../media/icons/icons8-github-50.png');
+    background-image: url('../media/icons/icons8-github-50.webp');
 }
 
 .content-button:hover{
     background-color: var(--main-color);
     color: var(--accent-color);
     .view{
-        background-image: url("../media/icons/icons8-eyes-cyan.png");
+        background-image: url("../media/icons/icons8-eyes-50-alt.png");
     }
     .launch{
-    background-image: url('../media/icons/icons8-launch-cyan.png');
+    background-image: url('../media/icons/icons8-launch-50-alt.png');
     }
     .git-repo{
-        background-image: url('../media/icons/icons8-github-cyan.png');
+        background-image: url('../media/icons/icons8-github-50-alt.webp');
     }
 
 }
